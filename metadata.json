@@ -1,0 +1,8 @@
+{
+  "name": "K-Drama Central",
+  "description": "A premium discovery platform for Korean Dramas with AI-powered recommendations and mood-based searching.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
